@@ -1,5 +1,6 @@
 # 導入するまでの道のり（Windows編）
-===
+
+[nodistでNode.jsをバージョン管理](http://qiita.com/satoyan419/items/56e0b5f35912b9374305)
 
 1. Nodist導入(Node.js(npm))
 2. Bower導入
