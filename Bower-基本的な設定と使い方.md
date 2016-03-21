@@ -13,6 +13,8 @@
 
 ## bower.json
 
+Bowerの設定ファイル
+
 ```
 {
   "name": "MilleFeuille",
