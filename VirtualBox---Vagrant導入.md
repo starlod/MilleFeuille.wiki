@@ -1,3 +1,11 @@
+# VirtualBox導入
+
+## VirtualBoxダウンロード
+
+https://www.virtualbox.org/wiki/Downloads
+
+`VirtualBox 5.0.16 for OS X hosts  amd64`を選択
+
 # Vagrant導入
 
 ## Vagrantダウンロード
