@@ -100,4 +100,7 @@ $ vagrant halt
 
 ```
 $ vagrant ssh
+# root権限
+$ su -
+パスワード: vagrant
 ```
