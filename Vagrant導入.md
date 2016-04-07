@@ -55,6 +55,41 @@ $ vagrant init centOS7
 ```
 # 起動
 $ vagrant up
+```
+
+### エラー発生
+
+```
+$ vagrant up
+Failed to mount folders in Linux guest. This is usually because
+the "vboxsf" file system is not available. Please verify that
+the guest additions are properly installed in the guest and
+can work properly. The command attempted was:
+
+mount -t vboxsf -o uid=`id -u vagrant`,gid=`getent group vagrant | cut -d: -f3` vagrant /vagrant
+mount -t vboxsf -o uid=`id -u vagrant`,gid=`id -g vagrant` vagrant /vagrant
+
+The error output from the last command was:
+
+/sbin/mount.vboxsf: mounting failed with the error: No such device
+```
+
+#### エラー解決方法
+
+`vagrant-vaguest`プラグインをインストールする
+http://techblog.clara.jp/2015/01/vagrant-3-centos7-virtual-machine/
+
+```
+$ vagrant plugin install vagrant-vaguest
+# 再度実行→成功
+$ vagrant up
+Bringing machine 'default' up with 'virtualbox' provider...
+==> default: VirtualBox VM is already running.
+```
+
+CentOS7だけで発生するようです(?)
+
+```
 # 状態確認
 $ vagrant status
 # 停止
