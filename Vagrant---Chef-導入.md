@@ -4,6 +4,12 @@
 $ gem update
 ```
 
+# VirtualBoxダウンロード
+
+[https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads)
+
+VirtualBox 5.0.16 for OS X hosts amd64を選択
+
 # Vagrantのインストール
 
 [http://vagrantup.com/downloads.html](http://vagrantup.com/downloads.html)
