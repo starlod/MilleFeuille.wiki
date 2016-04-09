@@ -4,7 +4,7 @@
 $ gem update
 ```
 
-# VirtualBoxダウンロード
+# VirtualBoxインストール
 
 [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads)
 
@@ -25,3 +25,14 @@ $ vagrant plugin install vagrant-vaguest
 ```
 $ vagrant plugin list
 ```
+
+# Chefインストール
+
+[https://downloads.getchef.com/chef-dk/](https://downloads.getchef.com/chef-dk/)
+
+## knife-soloのインストール
+
+```
+$ chef gem install knife-solo
+```
+
