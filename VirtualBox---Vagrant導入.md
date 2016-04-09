@@ -49,7 +49,7 @@ vagrant-vbguest (0.11.0)
 
 ```
 $ vagrant box add {name} {url}
-$ vagrant box add centOS7 https://f0fff3908f081cb6461b407be80daf97f07ac418.googledrive.com/host/0BwtuV7VyVTSkUG1PM3pCeDJ4dVE/centos7.box
+$ vagrant box add centOS70 https://f0fff3908f081cb6461b407be80daf97f07ac418.googledrive.com/host/0BwtuV7VyVTSkUG1PM3pCeDJ4dVE/centos7.box
 ```
 
 CentOS 7.0 64bit版 (CentOS7.0 x86_64 minimal)を追加します。
