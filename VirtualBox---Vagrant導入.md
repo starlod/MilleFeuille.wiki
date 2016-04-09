@@ -26,6 +26,23 @@ Vagrant 1.8.1
 
 http://weblabo.oscasierra.net/install-vagrant-onto-macosx/
 
+## Vagrant Pluginのインストール
+
+```
+$ vagrant plugin install vagrant-omnibus
+$ vagrant plugin install vagrant-aws
+```
+
+## Vagrant Pluginの確認
+
+```
+$ vagrant plugin list
+vagrant-aws (0.7.0)
+vagrant-omnibus (1.4.1)
+vagrant-share (1.1.5, system)
+vagrant-vbguest (0.11.0)
+```
+
 # 仮想マシンを作成
 
 ## 元となるテンプレートファイル(box)を追加
