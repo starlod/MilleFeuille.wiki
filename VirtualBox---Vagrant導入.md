@@ -65,14 +65,14 @@ $ vagrant box list
 ### 作業用ディレクトリを作成
 
 ```
-$ mkdir centOS7
-$ cd centOS7
+$ mkdir centOS70
+$ cd centOS70
 ```
 
 ### テンプレートboxを指定して初期化
 
 ```
-$ vagrant init centOS7
+$ vagrant init centOS70
 ```
 
 ## 仮想マシンの起動・停止
