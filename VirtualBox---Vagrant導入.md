@@ -147,3 +147,6 @@ site :opscode
 cookbook 'mysql'
 ```
 
+```
+$ vagrant reload --provision
+``
