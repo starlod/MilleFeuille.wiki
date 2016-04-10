@@ -129,3 +129,21 @@ $ vagrant ssh
 $ su -
 パスワード: vagrant
 ```
+
+## Berkshelf導入
+
+`Berkshelf`はChefとcookbookの依存関係を管理するツール
+
+```
+$ gem install berkshelf
+```
+
+## `Berksfile`ファイルを作成する。
+
+```
+$ cat Berksfile
+site :opscode
+
+cookbook 'mysql'
+```
+
