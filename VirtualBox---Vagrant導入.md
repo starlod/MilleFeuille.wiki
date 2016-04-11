@@ -31,6 +31,8 @@ http://weblabo.oscasierra.net/install-vagrant-onto-macosx/
 ```
 $ vagrant plugin install vagrant-omnibus
 $ vagrant plugin install vagrant-aws
+$ vagrant plugin install vagrant-chef-zero
+$ vagrant plugin install vagrant-vbox-snapshot
 ```
 
 ## Vagrant Pluginの確認
